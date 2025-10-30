@@ -1,0 +1,1 @@
+![imgAppFuncionando.png](imgAppFuncionando.png)
